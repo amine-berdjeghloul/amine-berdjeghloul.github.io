@@ -24,3 +24,4 @@ Je suis à la recherche d’un stage de 14 semaines à partir du 8 février 2027
 
 - [Consulter mon CV (PDF)](cv-amine-berdjeghloul.pdf)
 - [Me contacter par e-mail](mailto:amine.berdjeghloul@gmail.com)
+- [Mon profil LinkedIn](https://fr.linkedin.com/in/amine-berdjeghloul)
